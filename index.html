@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Saúde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Sistema de Saúde</h1>
+
+    <div class="card">
+
+        <h2>Cadastro de Pacientes</h2>
+
+        <input type="text" id="nomePaciente" placeholder="Nome">
+        <input type="number" id="idadePaciente" placeholder="Idade">
+        <input type="text" id="telefonePaciente" placeholder="Telefone">
+        <input type="text" id="enderecoPaciente" placeholder="Endereço">
+        <textarea id="historicoPaciente" placeholder="Histórico Médico"></textarea>
+
+        <button onclick="cadastrarPaciente()">
+            Cadastrar Paciente
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Cadastro de Médicos</h2>
+
+        <input type="text" id="nomeMedico" placeholder="Nome">
+        <input type="text" id="especialidadeMedico" placeholder="Especialidade">
+        <input type="text" id="telefoneMedico" placeholder="Telefone">
+
+        <button onclick="cadastrarMedico()">
+            Cadastrar Médico
+        </button>
+
+    </div>
+
+    <div class="card">
+         <h2>Agendamento de Consultas</h2>
+
+        <input type="number" id="pacienteConsulta" placeholder="ID do Paciente">
+        <input type="number" id="medicoConsulta" placeholder="ID do Médico">
+        <input type="date" id="dataConsulta">
+        <input type="time" id="horarioConsulta">
+        <textarea id="observacoesConsulta" placeholder="Observações"></textarea>
+
+        <button onclick="agendarConsulta()">
+            Agendar Consulta
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Relatórios</h2>
+
+        <button onclick="listarRelatorios()">
+            Gerar Relatório
+        </button>
+
+        <ul id="listaRelatorios"></ul>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
